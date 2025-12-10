@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=SistemRental
+comment1.params=
+comment1.target=SistemRental()
+comment2.params=
+comment2.target=void\ isiDataDumy()
+comment3.params=merk\ model\ tahun\ jumlahRoda
+comment3.target=void\ tambahMobil(java.lang.String,\ java.lang.String,\ int,\ int)
+comment4.params=merk\ model\ tahun\ jumlahRoda
+comment4.target=void\ tambahMotor(java.lang.String,\ java.lang.String,\ int,\ int)
+comment5.params=merk\ model\ tahun\ jenisSepeda
+comment5.target=void\ tambahSepeda(java.lang.String,\ java.lang.String,\ int,\ java.lang.String)
+comment6.params=
+comment6.target=void\ tampilkanKendaraanTersedia()
+comment7.params=namaPenyewa\ indexKendaraan
+comment7.target=void\ sewaKendaraan(java.lang.String,\ int)
+comment8.params=
+comment8.target=void\ tampilkanDataPenyewa()
+numComments=9
